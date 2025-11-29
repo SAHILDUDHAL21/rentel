@@ -99,7 +99,7 @@ class FloatingCart extends StatelessWidget {
                 ),
                 child: const Icon(
                   Icons.arrow_forward_ios_rounded,
-                  size: 18git init,
+                  size: 18,
                   color: AppColors.white,
                 ),
               ),
