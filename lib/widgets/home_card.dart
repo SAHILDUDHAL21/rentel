@@ -8,7 +8,7 @@ class HomeCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       //width: MediaQuery.of(context).size.width,
-      height: 210,
+      height: 230,
       decoration: BoxDecoration(
         //color: Colors.red,
         image: DecorationImage(
@@ -23,8 +23,8 @@ class HomeCard extends StatelessWidget {
             Text(
               "Rent an Experience",
               style: TextStyle(
-                fontSize: 28,
-                fontWeight: FontWeight.bold,
+                fontSize: 24,
+                fontWeight: FontWeight.w600,
                 color: Colors.white,
               ),
             ),
@@ -32,11 +32,11 @@ class HomeCard extends StatelessWidget {
               "From cars to campers - explore the world your way",
               style: TextStyle(
                 fontSize: 14,
-                fontWeight: FontWeight.w400,
-                color: Colors.white.withOpacity(0.9),
+                fontWeight: FontWeight.w600,
+                color: Colors.white,
               ),
             ),
-            SizedBox(height: 10,),
+            SizedBox(height: 30,),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [

@@ -33,7 +33,7 @@ class _CarProductCardState extends State<CarProductCard> {
       padding: const EdgeInsets.all(5),
       decoration: BoxDecoration(
         color: Colors.white,
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(10),
         boxShadow: [
           BoxShadow(
             color: Colors.black.withOpacity(0.08),
@@ -54,7 +54,7 @@ class _CarProductCardState extends State<CarProductCard> {
               if (widget.isImported)
                 ClipRRect(
                   borderRadius: const BorderRadius.only(
-                    topLeft: Radius.circular(20),
+                    topLeft: Radius.circular(10),
                   ),
                   child: Image.asset(
                     "assets/icons/imported_tag.png",
@@ -97,7 +97,7 @@ class _CarProductCardState extends State<CarProductCard> {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const SizedBox(width: 45,),
+              const SizedBox(width: 25,),
               GestureDetector(
                 onTap: () {
                   setState(() {
@@ -108,7 +108,7 @@ class _CarProductCardState extends State<CarProductCard> {
                   added
                       ? "assets/icons/qty_control.png"
                       : "assets/icons/add_button.png",
-                  width: 70,height: 40,
+                  width: 90,height: 50,
                 ),
               ),
             ],
@@ -122,7 +122,7 @@ class _CarProductCardState extends State<CarProductCard> {
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(
               fontSize: 12,
-              fontWeight: FontWeight.w900,
+              fontWeight: FontWeight.bold,
               color: AppColors.black,
             ),
           ),
@@ -158,10 +158,10 @@ class _CarProductCardState extends State<CarProductCard> {
               ),
             ),
 
-            const SizedBox(width: 4),
+            //const SizedBox(width: 0),
 
             Text(
-              "${widget.rating}",
+              "(521)",
               style: const TextStyle(fontSize: 11,),
             ),
           ],
@@ -178,7 +178,7 @@ class _CarProductCardState extends State<CarProductCard> {
                 style: TextStyle(fontSize: 11, color: Colors.black, fontWeight: FontWeight.bold),
               ),
               Text(
-                "↓25%",
+                "      ↓25%",
                 style: TextStyle(fontSize: 11, color: Colors.black54),
               ),
             ],

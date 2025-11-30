@@ -51,14 +51,14 @@ class CustAppBar extends StatelessWidget {
                         //   fontSize: 20,
                         //   fontWeight: FontWeight.bold,
                         // ),
-                        style: AppTextStyles.semiBold(16),
+                        style: AppTextStyles.semiBold(14),
                       ),
                       const SizedBox(height: 4),
                       Row(
                         children: [
                            Text(
                             "BEML Layout, Brookefield ",
-                            style: AppTextStyles.semiBold(12),
+                            style: AppTextStyles.medium(14),
                           ),
                           Image.asset("assets/icons/dropdown.png",
                               height: 5, color: AppColors.black),
@@ -96,7 +96,7 @@ class CustAppBar extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 12),
                 decoration: BoxDecoration(
                   color: AppColors.white,
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
                   children: [
@@ -164,7 +164,7 @@ class CustAppBar extends StatelessWidget {
                                 color: textc)),
                         SizedBox(height: 3),
                         Container(
-                          height: 3,
+                          height: 1.6,
                           width: 40,
                           decoration: BoxDecoration(
                             color: textc,
@@ -179,7 +179,7 @@ class CustAppBar extends StatelessWidget {
                   Expanded(
                     child: Column(
                       children: [
-                        Opacity(opacity: 0.8,
+                        Opacity(opacity: 0.7,
                         child: Image.asset("assets/icons/essentials.png", height: 18,color: textc,)),
                         SizedBox(height: 4),
                         Text("Essentials",

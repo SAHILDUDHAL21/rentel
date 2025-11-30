@@ -17,7 +17,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 89,
+      height: 100,
       padding: const EdgeInsets.only(left: 18,top: 10,bottom: 10),
       decoration: const BoxDecoration(
         color: AppColors.white,
@@ -25,50 +25,58 @@ class _BottomNavBarState extends State<BottomNavBar> {
           BoxShadow(color: Colors.black12, blurRadius: 4),
         ],
       ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      child: Column(
         children: [
-          _navItem(
-            index: 0,
-            icon: "assets/icons/home.png",
-            activeIcon: "assets/icons/home-a.png",
-            label: "Home",
-          ),
-          _navItem(
-            index: 1,
-            icon: "assets/icons/explore.png",
-            activeIcon: "assets/icons/explore-a.png",
-            label: "Explore",
-          ),
-          _navItem(
-            index: 2,
-            icon: "assets/icons/rent.png",
-            activeIcon: "assets/icons/rent-a.png",
-            label: "Rentals",
-          ),
-          _navItem(
-            index: 3,
-            icon: "assets/icons/fav.png",
-            activeIcon: "assets/icons/fav-a.png",
-            label: "Favourites",
-          ),
-
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
-            decoration: BoxDecoration(
-              color: Colors.greenAccent.shade400,
-              borderRadius: const BorderRadius.only(
-                topLeft: Radius.circular(20),
-                bottomLeft: Radius.circular(20),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              _navItem(
+                index: 0,
+                icon: "assets/icons/home.png",
+                activeIcon: "assets/icons/home-a.png",
+                label: "Home",
               ),
-            ),
-            child:  Text(
-              "Switch To \n Provider",
-              style: AppTextStyles.semiBold(12, color: AppColors.white),
-            ),
+              _navItem(
+                index: 1,
+                icon: "assets/icons/explore.png",
+                activeIcon: "assets/icons/explore-a.png",
+                label: "Explore",
+              ),
+              _navItem(
+                index: 2,
+                icon: "assets/icons/rent.png",
+                activeIcon: "assets/icons/rent-a.png",
+                label: "Rentals",
+              ),
+              _navItem(
+                index: 3,
+                icon: "assets/icons/fav.png",
+                activeIcon: "assets/icons/fav-a.png",
+                label: "Favourites",
+              ),
+
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+                decoration: BoxDecoration(
+                  color: Colors.greenAccent.shade400,
+                  borderRadius: const BorderRadius.only(
+                    topLeft: Radius.circular(20),
+                    bottomLeft: Radius.circular(20),
+                  ),
+                ),
+                child:  Text(
+                  "Switch To \n Provider",
+                  style: AppTextStyles.semiBold(12, color: AppColors.white),
+                ),
+              ),
+              //SizedBox(height: 2,)
+            ],
           ),
+          const SizedBox(height: 10),
+
         ],
       ),
+
     );
   }
 
